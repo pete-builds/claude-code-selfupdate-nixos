@@ -1,14 +1,14 @@
 {
-  "version": "2.1.336",
+  "version": "2.1.337",
   "_comment": "Anthropic's own published sha256 checksums, transcribed verbatim from https://downloads.claude.ai/claude-code-releases/<version>/manifest.json. Regenerate with lib/update.sh.",
   "platforms": {
-    "darwin-arm64": "5ff7d132ea6b4c7bed79e6d51d617585a7e3dd24b69bec55904fbed685e47772",
-    "darwin-x64": "70fb2fab2743f6a33f3dc2a87161caf87d4388a80b5a62dcbb31623aa68d9a1f",
-    "linux-arm64": "5b207a0c4799f8bc968e43015ea783449df6467bd5b4e44b565d199afaad1267",
-    "linux-x64": "5d3404165dbce2799e52375361a3704151c927cdb1c7d2b42ec7847aa21f26da",
-    "linux-arm64-musl": "1ab077d1d4e4ad91b434d93e1dbf000532f9e51d300b6a1b229a9da6a8207848",
-    "linux-x64-musl": "33965529a70ffe7633b6c1802b93c03825405941fc72fda0659eac108c9254b5",
-    "win32-x64": "a0bbd1c23cde505be284a30ff06a2c2bb428a61d7fe0dbc3484c622b9e02508c",
-    "win32-arm64": "04cc9d77db4b0fdb0329b4c8db9b41be58f6531c0c230f64e45e948d79fcc680"
+    "darwin-arm64": "75b51a9f6ec341865954479a8ea2096e4831222816712b51bb32ace1ee45657f",
+    "darwin-x64": "c42fbaf51be2563b983cc7ec7926688fa1dc994857c1c550220b0099fcdf4d8f",
+    "linux-arm64": "1159d8c5981163c3c988f8f543f0314ae2decee19d9c97926bad203ce93fb5ca",
+    "linux-x64": "e102f5752019657477a0f39f9c8eed2bab7bf99e6adbbe4be10f939a8990e282",
+    "linux-arm64-musl": "7ba572ed08c0ff12023ac1e21a5f774b2a6b07b092594514b7e6ba03c53b017d",
+    "linux-x64-musl": "cd423eaa2cbb6d52e20439213bb2c8828676bd4caad652f824b8b931f157470e",
+    "win32-x64": "22c67de30d21ccd540329b9c81d045f023338be79ebfbce700be8656bae44a9a",
+    "win32-arm64": "09e6e34667b9e6454ae6fb09c36c133a93f2253182f649c3e7951d16abb785ff"
   }
 }
